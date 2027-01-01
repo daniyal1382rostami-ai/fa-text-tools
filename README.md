@@ -33,10 +33,14 @@ Iranian mobile number validation, and Jalali (Persian) calendar conversion.
 
 ## Installation
 
-From source (until the first PyPI release):
+```bash
+pip install fa-text-tools
+```
+
+Or from source:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/daniyal1382rostami-ai/fa-text-tools.git
 cd fa-text-tools
 pip install .
 ```
